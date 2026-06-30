@@ -1,4 +1,4 @@
-# Meu-primeiro-arquivo-README-para-a-EBAC-psafe831@gmail.com
+# Meu-primeiro-arquivo-README-para-a-EBAC
 Projeto arquivo README EBAC
 # gitbash
 # gitadd
